@@ -1,1 +1,1 @@
-{"data":{"algo":"sha256","codes":[]},"generated_at":"2027-01-01T00:57:29Z","publisher":"stance-master","schema":"bothlegs.holder_codes","sig":{"alg":"ed25519","kid":"b1","value":"uSIjWdXnGGwAOb6i7DBz1z0U8ksUBd1-4vMAsTx33-oy48X8mjMSvWRryUVk8KzlzbBgkZcWyjZsEWnzj3tuBQ"},"version":1}
+{"data":{"algo":"sha256","codes":[]},"generated_at":"2027-01-01T01:25:17Z","publisher":"stance-master","schema":"bothlegs.holder_codes","sig":{"alg":"ed25519","kid":"b1","value":"Y4bBvpNMfEsaOxOdxhtuKOATfrnHrhJG7Ebxu4XLsniq2dpAdvBEvgQH6gRkqPaYPqrutVSiYpDNKs94sbgcBw"},"version":1}
